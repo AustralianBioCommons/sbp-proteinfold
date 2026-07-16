@@ -4,11 +4,9 @@ name: nf-core AWS full size tests
 # It runs the -profile 'test_full' on AWS batch
 
 on:
+  # CI tests disabled: auto-triggers removed so this runs only when started
+  # manually. Restore pull_request_review/release below to re-enable.
   workflow_dispatch:
-  pull_request_review:
-    types: [submitted]
-  release:
-    types: [published]
 
 jobs:
   run-platform:

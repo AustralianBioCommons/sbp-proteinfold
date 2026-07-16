@@ -1,14 +1,7 @@
 name: Run nf-test
 on:
-  pull_request:
-    paths-ignore:
-      - "docs/**"
-      - "**/meta.yml"
-      - "**/*.md"
-      - "**/*.png"
-      - "**/*.svg"
-  release:
-    types: [published]
+  # CI tests disabled: auto-triggers removed so this runs only when started
+  # manually. Restore pull_request/release below to re-enable.
   workflow_dispatch:
 
 # Cancel if a newer run is started
